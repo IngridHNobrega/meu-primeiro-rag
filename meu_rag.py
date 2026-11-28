@@ -7,7 +7,7 @@ import google.generativeai as genai
 load_dotenv()
 
 ARQUIVO_BASE = Path(__file__).parent / "secret.txt"
-MODELO_PADRAO = "gemini-1.5-flash"
+MODELO_PADRAO = "gemini-2.5-flash"
 PERGUNTA_PADRAO = "Qual é o nome da capivara do rei de Atlântida e o que ela come?"
 
 
