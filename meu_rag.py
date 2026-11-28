@@ -7,7 +7,7 @@ import google.generativeai as genai
 load_dotenv()
 
 ARQUIVO_BASE = Path(__file__).parent / "secret.txt"
-MODELO_PADRAO = "gemini-2.5-flash"
+MODELO_PADRAO = "gemini-3.1-flash-lite"
 PERGUNTA_PADRAO = "Qual é o nome da capivara do rei de Atlântida e o que ela come?"
 
 
@@ -19,7 +19,7 @@ def configurar_modelo(nome_modelo: str = MODELO_PADRAO) -> genai.GenerativeModel
             "Variável GEMINI_API_KEY não encontrada. "
             "Crie um arquivo .env baseado no .env.example e adicione sua chave."
         )
-    genai.configure(api_key=api_key)
+    genai.configure(api_key=api_key, transport="rest")
     return genai.GenerativeModel(nome_modelo)
 
 
