@@ -1,0 +1,17 @@
+# Segredos e credenciais (NUNCA versionar)
+.env
+
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Descomente a linha abaixo se o seu arquivo de base contiver dados reais/sensíveis:
+# Secret.txt
