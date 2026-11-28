@@ -6,7 +6,7 @@ A ideia aqui é simples e direta: mostrar na prática como uma IA responde quand
 
 ## Como funciona na prática
 
-Modelos de linguagem não têm acesso a arquivos locais ou informações inéditas. Para resolver isso, o projeto segue três passinhos bem claros:
+Modelos de linguagem não têm acesso a arquivos locais ou informações inéditas. Para resolver isso, o projeto segue três passos bem claros:
 
 1. **Recuperação (Retrieval):** o código lê um arquivo `.txt` local (`secret.txt`) com uma informação inventada que o modelo nunca viu antes.
 2. **Aumento (Augmentation):** esse texto é combinado com a pergunta no prompt, junto com a orientação de responder apenas com base no documento.
@@ -23,7 +23,7 @@ flowchart LR
 
 ## Demonstração: com contexto vs. sem contexto
 
-Para ver a lógica funcionando passo a passo, dá uma olhadinha no notebook comparativo já executado:
+Para ver a lógica funcionando passo a passo, é só você dar uma olhadinha no notebook comparativo já executado:
 
 - **[demonstracao_rag.ipynb](./demonstracao_rag.ipynb)**
 
@@ -36,7 +36,7 @@ Nele eu faço a mesma pergunta duas vezes: primeiro enviando o conteúdo de `sec
 - **python-dotenv** para cuidar da chave de API de forma segura
 - **Jupyter Notebook** para a demonstração comparativa
 
-## Como testar por aí
+## Como testar na sua máquina
 
 1. Clone o repositório e entre na pasta do projeto.
 2. Crie e ative um ambiente virtual:
@@ -59,3 +59,5 @@ Nele eu faço a mesma pergunta duas vezes: primeiro enviando o conteúdo de `sec
 - [ ] Ler outros formatos de arquivo (`.pdf`, `.md`, `.docx`)
 - [ ] Dividir textos maiores em partes (*chunking*) com busca semântica e banco vetorial (ChromaDB ou FAISS)
 - [ ] Criar uma interface web simples com Streamlit
+
+## Feito com <3 por Ingrid Hanna 
